@@ -10,7 +10,7 @@
 - `cars_train_clean.csv` — почищенный train, его использует приложение для графиков
 - `requirements.txt` — зависимости
 
-Приложение: _ссылка будет тут_
+Приложение: https://hw1regression.streamlit.app/
 
 Запуск локально:
 
